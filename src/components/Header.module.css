@@ -1,0 +1,59 @@
+
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 25px;
+  letter-spacing: -0.5px;
+}
+
+.brand:hover {
+  color: #0f172a;
+}
+
+.brandIcon {
+  color: #2563eb;
+}
+
+.navLink {
+  color: #475569;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 16px !important;
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: #2563eb;
+}
+
+.navLink:focus {
+  color: #2563eb;
+}
+
+.menuButton {
+  border: 1px solid #cbd5e1;
+  padding: 7px 10px;
+}
+
+.menuButton:focus {
+  box-shadow: none;
+}
+
+@media (max-width: 991px) {
+  .navigation {
+    padding-top: 15px;
+    padding-bottom: 10px;
+  }
+
+  .navLink {
+    padding: 10px 0 !important;
+  }
+}

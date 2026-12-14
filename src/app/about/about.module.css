@@ -1,0 +1,106 @@
+
+.aboutSection {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.aboutContent {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sectionLabel {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.aboutContent h1 {
+  color: #0f172a;
+  font-size: 42px;
+  font-weight: 800;
+  margin: 18px 0;
+}
+
+.aboutContent h1 span {
+  color: #2563eb;
+}
+
+.aboutDescription {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.aboutCards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.aboutCard {
+  padding: 28px 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+  transition: 0.3s ease;
+}
+
+.aboutCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+}
+
+.aboutCard h3 {
+  color: #0f172a;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.aboutCard p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.aboutGoal {
+  margin-top: 45px;
+  padding: 30px;
+  background: #eff6ff;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.aboutGoal h2 {
+  color: #0f172a;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.aboutGoal p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .aboutSection {
+    padding: 40px 0;
+  }
+
+  .aboutContent h1 {
+    font-size: 32px;
+  }
+
+  .aboutCards {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutGoal {
+    padding: 22px;
+  }
+}
