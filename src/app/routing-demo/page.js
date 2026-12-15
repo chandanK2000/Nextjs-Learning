@@ -19,13 +19,14 @@ const routingTopics = [
   {
     title: "Route Groups",
     description: "Organize routes without affecting the URL.",
-    path: "/pricing",
+    // path: "/login",
+    path: "/register",
     label: "(group)",
   },
   {
     title: "Private Folders",
     description: "Organize internal files using underscore folders.",
-    path: null,
+    path: "/contact",
     label: "_folder",
   },
   {

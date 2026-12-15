@@ -1,5 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
+import Header from "../_components/Header";
 
 const ContactPage = () => {
 
@@ -81,6 +82,11 @@ const ContactPage = () => {
       `}</style>
 
       <section className="contactSection">
+        {/* Reusable component from Next.js Private Folder (_components) */}
+        <Header/>
+        <p style={{ textAlign: "center", color: "#64748b", marginTop: "15px" }}>
+  (Header imported from _components – Next.js Private Folder)
+</p>
         <div className="contactContainer">
           <h1 className="contactTitle">Contact Us (Internal Css Here)</h1>
           <button className="btn btn-primary my-2" onClick={gottoHomePage}>Go to Home page</button>
