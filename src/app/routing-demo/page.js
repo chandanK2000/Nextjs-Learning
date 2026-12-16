@@ -45,7 +45,7 @@ const routingTopics = [
 
 export default function RoutingDemoPage() {
   return (
-    <section style={{ padding: "30px 0" }}>
+    <section style={{ padding: "30px 20px" }}>
       <div style={{ textAlign: "center", marginBottom: "40px" }}>
         <p style={{ color: "#2563eb", fontWeight: "700" }}>
           NEXT.JS LEARNING

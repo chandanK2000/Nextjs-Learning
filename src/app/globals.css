@@ -1,9 +1,7 @@
+/* @import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities); */
 
-/* @import "tailwindcss"; */
-
-/* =========================
-   Global Styles
-========================= */
+/* Global Styles */
 
 * {
   margin: 0;
@@ -23,15 +21,11 @@ a {
   color: inherit;
 }
 
-/* =========================
-   Main Content
-========================= */
+/* Main Content */
 
 main {
   min-height: 65vh;
-  max-width: 1200px;
   margin: auto;
-  padding: 0px 24px;
 }
 
 @media (max-width: 768px) {

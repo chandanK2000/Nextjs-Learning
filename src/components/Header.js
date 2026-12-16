@@ -5,7 +5,6 @@ import styles from "./Header.module.css";
 import { useEffect } from "react";
 
 const Header = () => {
-
   useEffect(() => {
     import("bootstrap/dist/js/bootstrap.bundle.min.js");
   }, []);
@@ -38,23 +37,22 @@ const Header = () => {
           className={`collapse navbar-collapse ${styles.navigation}`}
           id="mainNavbar"
         >
-          <ul className="navbar-nav  align-items-lg-center gap-lg-2">
-            {/* Home */}
+          <ul className="navbar-nav align-items-lg-center gap-lg-2">
             <li className="nav-item">
               <Link href="/" className={`nav-link ${styles.navLink}`}>
                 Home
               </Link>
             </li>
 
-            {/* Pages Dropdown */}
+            {/* phase 1 */}
+
             <li className="nav-item dropdown">
               <button
                 className={`nav-link dropdown-toggle ${styles.navLink}`}
                 type="button"
                 data-bs-toggle="dropdown"
-                aria-expanded="false"
               >
-                Pages
+                Phase 1
               </button>
 
               <ul className="dropdown-menu">
@@ -78,17 +76,48 @@ const Header = () => {
                     Contact
                   </Link>
                 </li>
+                <li>
+                  <Link className="dropdown-item" href="/tailwind-demo">
+                    Tailwind Demo
+                  </Link>
+                </li>
+                <li>
+                  <Link className="dropdown-item" href="/routing-demo">
+                    Routing Demo
+                  </Link>
+                </li>
+                <li>
+                  <Link className="dropdown-item" href="/admin">
+                    Admin Dashboard
+                  </Link>
+                </li>
+                <li>
+                  <Link className="dropdown-item" href="/user">
+                    User Dashboard
+                  </Link>
+                </li>
               </ul>
             </li>
 
-               {/* Routing Demo */}
-            <li className="nav-item">
-              <Link
-                href="/routing-demo"
-                className={`nav-link ${styles.navLink}`}
+            {/* phase 2 */}
+
+            <li className="nav-item dropdown">
+              <button
+                className={`nav-link dropdown-toggle ${styles.navLink}`}
+                type="button"
+                data-bs-toggle="dropdown"
               >
-                Routing Demo
-              </Link>
+                Phase 2
+              </button>
+
+              <ul className="dropdown-menu">
+                <li>
+                  <Link className="dropdown-item" href="/about">
+                    About
+                  </Link>
+                </li>
+               
+              </ul>
             </li>
           </ul>
         </div>
