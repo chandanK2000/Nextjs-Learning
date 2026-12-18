@@ -96,6 +96,24 @@ const Header = () => {
                     User Dashboard
                   </Link>
                 </li>
+
+                <li>
+                  <Link className="dropdown-item" href="/streaming-demo">
+                    Streaming Demo
+                  </Link>
+                </li>
+
+                <li>
+                  <Link className="dropdown-item" href="/suspense-demo">
+                     Suspense Demo
+                  </Link>
+                </li>
+
+                <li>
+                  <Link className="dropdown-item" href="/partial-render-demo">
+                     Partial-render-demo
+                  </Link>
+                </li>
               </ul>
             </li>
 
@@ -112,10 +130,102 @@ const Header = () => {
 
               <ul className="dropdown-menu">
                 <li>
-                  <Link className="dropdown-item" href="/about">
-                    About
+                  <Link className="dropdown-item" href="/use-state">
+                    UseState
                   </Link>
                 </li>
+
+                <li>
+                  <Link className="dropdown-item" href="/use-effect">
+                     UseEffect
+                  </Link>
+                </li>
+
+                <li>
+                  <Link className="dropdown-item" href="/show-password">
+                     showPassword
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/event-handling">
+                     EventDemoPage
+                  </Link>
+                </li>
+               
+                <li>
+                  <Link className="dropdown-item" href="/props-demo">
+                     Props-demo
+                  </Link>
+                </li>
+
+                  <li>
+                  <Link className="dropdown-item" href="/server-to-client">
+                     Server_to_clients
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/client-to-server">
+                     Client_to_servers
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/rendering-demo">
+                     Rendering-demo
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/csr-demo">
+                     CSR-demo
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/ssr-demo">
+                     SSR-demo
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/ssg-demo">
+                     SSG-demo
+                  </Link>
+                </li>
+               
+                <li>
+                  <Link className="dropdown-item" href="/isr-demo">
+                     ISR-demo
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/static-demo">
+                     Static-rendering-demo
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/dynamic-demo">
+                     Dynamic-rendering-demo
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/request-time-demo">
+                     Request-time-demo
+                  </Link>
+                </li>
+               
+               <li>
+                  <Link className="dropdown-item" href="/prerender-demo">
+                     Prerender-demo
+                  </Link>
+                </li>
+               
+               
                
               </ul>
             </li>
