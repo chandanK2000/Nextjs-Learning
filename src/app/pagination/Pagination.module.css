@@ -1,0 +1,98 @@
+
+.container {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  padding: 35px;
+  border-radius: 16px;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  color: #334155;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #00000010;
+}
+
+.card span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.card h3 {
+  color: #1e293b;
+  margin: 15px 0;
+  text-transform: capitalize;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.pagination button {
+  padding: 12px 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.error {
+  color: red;
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pagination {
+    gap: 12px;
+  }
+}

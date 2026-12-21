@@ -229,6 +229,98 @@ const Header = () => {
                
               </ul>
             </li>
+
+
+              {/* phase 3 */}
+
+            <li className="nav-item dropdown">
+              <button
+                className={`nav-link dropdown-toggle ${styles.navLink}`}
+                type="button"
+                data-bs-toggle="dropdown"
+              >
+                Phase 3
+              </button>
+
+              <ul className="dropdown-menu">
+                <li>
+                  <Link className="dropdown-item" href="/users">
+                    	Fetch API in Server Components
+                  </Link>
+                </li>
+
+                <li>
+                  <Link className="dropdown-item" href="/clientUsers">
+                    	Client User
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/async-users">
+                    		Async Server 
+                  </Link>
+                </li>
+
+                  <li>
+                  <Link className="dropdown-item" href="/parallel-fetch">
+                    		Parallel FetchPage
+                  </Link>
+                </li>
+
+
+                  <li>
+                  <Link className="dropdown-item" href="/sequential-fetch">
+                    		Sequntial Fetching
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/pagination">
+                    		Pagination
+                  </Link>
+                </li>
+
+                  <li>
+                  <Link className="dropdown-item" href="/dynamic-fetch">
+                    		Dynamic fetch
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/api-response">
+                    		Api Response
+                  </Link>
+                </li>
+
+                 <li>
+                  <Link className="dropdown-item" href="/data-transformation">
+                    		Data Transformation
+                  </Link>
+                </li>
+              </ul>
+            </li>
+
+             {/* phase 4 */}
+
+            <li className="nav-item dropdown">
+              <button
+                className={`nav-link dropdown-toggle ${styles.navLink}`}
+                type="button"
+                data-bs-toggle="dropdown"
+              >
+                Phase 4
+              </button>
+
+              <ul className="dropdown-menu">
+                <li>
+                  <Link className="dropdown-item" href="/users">
+                    	Fetch API in Server Components
+                  </Link>
+                </li>
+
+          
+              </ul>
+            </li>
           </ul>
         </div>
       </div>
